@@ -1,0 +1,10 @@
+<resources>
+    <!-- Existing material colors (you can keep or modify as needed) -->
+    <color name="purple_500">#009688</color>
+    <color name="purple_700">#03A9F4</color>
+    <color name="teal_700">#FF5722</color>
+
+
+    <color name="button_text">#FFFFFF</color>
+    <color name="background_overlay">#00000020</color>
+</resources>
