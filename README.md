@@ -46,4 +46,4 @@ This module is ideal for garment factories, retail stores, or warehouses that ne
 
 Here’s a screenshot of the app:
 
-![App Screenshot](assets/photostock1.png)
+![App Screenshot](app/assets/photostock1.png)
